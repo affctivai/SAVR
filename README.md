@@ -1,6 +1,6 @@
 # SAVR
 
-This is the official implementation of **"Guiding Visual Evidence with Saliency Maps for Video Emotion Recognition"** (ACCV 2026). [[PDF]](https://openaccess.thecvf.com/content/ACCV2026/papers/Lee_Guiding_Visual_Evidence_with_Saliency_Maps_for_Video_Emotion_Recognition_ACCV_2026_paper.pdf)
+This is the official implementation of **"Guiding Visual Evidence with Saliency Maps for Video Emotion Recognition"** (ACCV 2026). [[PDF]](https://openaccess.thecvf.com/content/ACCV2026/papers/Lee_Guiding_Visual_Evidence_with_Saliency_Maps_for_Video_Emotion_Recognition_ACCV_2026_paper.pdf) [[link]](https://openaccess.thecvf.com/content/ACCV2026/html/Lee_Guiding_Visual_Evidence_with_Saliency_Maps_for_Video_Emotion_Recognition_ACCV_2026_paper.html)
 
 SAVR (Saliency-Aware Visual Reweighting) is a model-agnostic module that reweights the visual features of video emotion recognition models using predicted saliency maps, amplifying salient regions and suppressing less salient ones. It introduces no additional learnable parameters. This repository provides SAVR applied to **VAANet** on the **VideoEmotion-8 (VE8)** dataset, including the Difference After Covering (DAC) evaluation.
 
