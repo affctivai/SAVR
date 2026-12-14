@@ -103,6 +103,7 @@ If you find this work useful, please cite our paper:
   title     = {Guiding Visual Evidence with Saliency Maps for Video Emotion Recognition},
   author    = {Lee, Sumin and Woo, ChaeEun and Kim, Byung Hyung},
   booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+  pages     = {5874--5886},
   year      = {2026}
 }
 ```
